@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+openai
+pillow
+numpy
+scikit-learn
+torch
+transformers
+python-multipart

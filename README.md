@@ -1,12 +1,11 @@
 # PrincessGlow
 
-PrincessGlow is a full-stack AI-powered skincare web application that helps users analyze their skin concerns and receive personalized skincare routines. The application allows users to upload a selfie and/or complete a short quiz, then generates tailored recommendations using computer vision and machine learning models.
+PrincessGlow is a full-stack AI-powered skincare web application that helps users analyze their skin concerns and receive personalized skincare routines.  
+The application allows users to upload a selfie and/or complete a short quiz, then generates tailored recommendations using computer vision and machine learning models.
 
 ## Project Structure
 princessglow/
-
 ├── frontend/ # React (Vite) app
-
 └── backend/ # FastAPI app
 
 
@@ -24,28 +23,23 @@ princessglow/
    cd backend
 
 2. Install dependencies (use a virtual environment if preferred):
-   ```bash
-   pip install -r requirements.txt
+pip install -r requirements.txt
 
-4. Run the FastAPI server:
-   ```bash
-   uvicorn main:app --reload
+3. Run the FastAPI server:
+uvicorn main:app --reload
 
-5. Backend will start at: http://127.0.0.1:8000
+4. Backend will start at: http://127.0.0.1:8000
 
 
 ### 2. Frontend (React + Vite)
 
 1. Navigate to the frontend folder:
-   ```bash
-   cd frontend
+cd frontend
 
 2. Install dependencies:
-   ```bash
-   npm install
+npm install
 
 3. Start the dev server:
-   ```bash
-   npm run dev
+npm run dev
 
 4. Frontend will start at: http://127.0.0.1:5173
